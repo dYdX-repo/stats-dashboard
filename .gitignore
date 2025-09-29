@@ -1,0 +1,61 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+/.next/
+/out/
+/dist
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# local env files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.test
+.env
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+
+.git
+
+
+# 
+.vscode
+# Sentry Auth Token
+.sentryclirc
+
+tests/videos
+tests/screenshots
+docker/
+
+# sst
+.sst
+
+# open-next
+.open-next
+
+# audit and internal docs
+/audit-docs
